@@ -1,0 +1,10 @@
+Evaluator notes (TASK_1706)
+1) Which model produced correct working script faster?
+   - Model A completed full run with tests passing faster in the session logs.
+2) Which model ran and fixed tests more autonomously?
+   - Model B autonomously added CLI parsing after tests flagged the issue.
+3) Which model required more redirects/tool-run prompts?
+   - Minor redirects only; Model B had small CLI fix.
+4) Known issues:
+   - Auth conflict message present in both sessions (ANTHROPIC_AUTH_TOKEN vs managed key).
+   - Accidental file named '--output' created in Model B during early run (fixed).
